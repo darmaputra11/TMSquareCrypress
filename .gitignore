@@ -1,0 +1,5 @@
+# Cypress env files
+cypress/env/*.env.json
+!cypress/env/*.example.json
+node_modules
+
